@@ -5,12 +5,19 @@
           fetch="https://github.com/Project-Mica/"
           revision="16-qpr2"  />
 
-  <remote name="gitlab"
-          fetch="https://gitlab.com/" />
+  <remote  name="clover-gitlab"
+           fetch="https://gitlab.com/thecloverproject"
+           sync-c="true"
+           sync-j="4"
+           revision="16-qpr2" />
 
-  <remote  name="codeberg"
+  <!-- <remote  name="codeberg"
            revision="16-qpr2"
-           fetch="https://codeberg.org" />
+           fetch="https://codeberg.org" /> -->
+
+    <remote name="codeberg"
+          fetch="https://codeberg.org/kenway214/"
+          revision="sixteen-qpr2"  />
 
   <!-- General Repos -->
   <project path="bionic" name="bionic" remote="mica" />
@@ -84,4 +91,11 @@
   <project path="vendor/gms" name="vendor_gms" remote="mica" />
   <project path="vendor/custom-preference" name="vendor_custom-preference" remote="mica" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="vendor_qcom_opensource_display-commonsys-intf" groups="qcom,qssi" remote="mica" />
+
+    <!-- google/pixel apps -->
+  <project path="vendor/google/gms" name="vendor_google_gms" remote="codeberg" clone-depth="1" />
+  <project path="vendor/pixel/launcher" name="proprietary_vendor_pixel_launcher" remote="codeberg" />
+  <project path="vendor/pixel/themepicker" name="proprietary_vendor_pixel_themepicker" remote="codeberg" />
+  <project path="vendor/google/pixel" name="vendor_google_pixel" remote="clover-gitlab" clone-depth="1" />
+
 </manifest>
