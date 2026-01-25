@@ -9,6 +9,9 @@
           revision="16-qpr2"  />
   <remote name="gitlab"
           fetch="https://gitlab.com/" />
+
+  <remote name="zenlab"
+          fetch="https://gitlab.com/zenzer0s/" />
   <remote  name="codeberg"
            revision="16-qpr2"
            fetch="https://codeberg.org" />
@@ -83,7 +86,8 @@
   <project path="system/update_engine" name="system_update_engine" remote="mica" />
 
   <!-- Vendor Repos -->
-  <project path="vendor/gms" name="vendor_gms" remote="zen" />
+  <project path="vendor/revanced" name="vendor_revanced" remote="zenlab" revision="main" />
+  <project path="vendor/gms" name="vendor_gms" remote="zenlab" />
   <project path="vendor/mica" name="vendor_mica" remote="zen" />
   <project path="vendor/custom-preference" name="vendor_custom-preference" remote="mica" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="vendor_qcom_opensource_display-commonsys-intf" groups="qcom,qssi" remote="mica" />
