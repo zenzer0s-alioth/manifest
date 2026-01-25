@@ -4,10 +4,11 @@
   <remote name="mica"
           fetch="https://github.com/Project-Mica/"
           revision="16-qpr2"  />
-
+  <remote name="zen"
+          fetch="https://github.com/zenzer0s-alioth/"
+          revision="16-qpr2"  />
   <remote name="gitlab"
           fetch="https://gitlab.com/" />
-
   <remote  name="codeberg"
            revision="16-qpr2"
            fetch="https://codeberg.org" />
@@ -37,7 +38,7 @@
 
   <!-- Frameworks Repos -->
   <project path="frameworks/av" name="frameworks_av" remote="mica" />
-  <project path="frameworks/base" name="frameworks_base" remote="mica" />
+  <project path="frameworks/base" name="frameworks_base" remote="zen" />
   <project path="frameworks/native" name="frameworks_native" remote="mica" />
 
   <!-- Hardware repos -->
@@ -67,7 +68,9 @@
   </project>
 
   <!-- Packages Repos -->
-  <project path="packages/apps/Settings" name="packages_apps_Settings" remote="mica" />
+  <project path="packages/apps/OpenDelta" name="packages_apps_OpenDelta" remote="zen" revision="16-qpr2" />
+  <project path="packages/apps/ParanoidSense" name="PixelOS-AOSP/android_packages_apps_ParanoidSense" remote="github" revision="sixteen-qpr2" />
+  <project path="packages/apps/Settings" name="packages_apps_Settings" remote="zen" />
   <project path="packages/apps/ColumbusService" name="packages_apps_ColumbusService" remote="mica" />
   <project path="packages/modules/Bluetooth" name="packages_modules_Bluetooth" remote="mica" />
   <project path="packages/modules/Connectivity" name="micaos/packages_modules_Connectivity" remote="codeberg" />
@@ -80,8 +83,8 @@
   <project path="system/update_engine" name="system_update_engine" remote="mica" />
 
   <!-- Vendor Repos -->
-  <project path="vendor/mica" name="vendor_mica" remote="mica" />
-  <project path="vendor/gms" name="vendor_gms" remote="mica" />
+  <project path="vendor/gms" name="vendor_gms" remote="zen" />
+  <project path="vendor/mica" name="vendor_mica" remote="zen" />
   <project path="vendor/custom-preference" name="vendor_custom-preference" remote="mica" />
   <project path="vendor/qcom/opensource/commonsys-intf/display" name="vendor_qcom_opensource_display-commonsys-intf" groups="qcom,qssi" remote="mica" />
 </manifest>
